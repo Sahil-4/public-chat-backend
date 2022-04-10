@@ -9,10 +9,8 @@ const Chat_room = "Public-Chat";
 
 const io = new Server(httpServer, {
     cors: {
-        origin: `https://a-public-chat.web.app/`,
+        origin: `*`,
         methods: ["GET", "POST"],
-        allowedHeaders: ["App-Name"],
-        credentials: true
     }
 });
 
@@ -50,7 +48,6 @@ io.on("connection", (socket) => {
         io.to(Chat_room).emit('users', users);
     });
 });
-
 
 app.get('/', (req, res) => {
     res.send("hey there!");
