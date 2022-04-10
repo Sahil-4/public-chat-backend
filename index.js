@@ -56,4 +56,4 @@ app.get('/', (req, res) => {
     res.send("hey there!");
 });
 
-httpServer.listen(port, () => console.log(`Server is running on port ${port}`));
+httpServer.listen(process.env.PORT || 3000, () => console.log(`Server is running on port ${port}`));
