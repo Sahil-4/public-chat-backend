@@ -9,7 +9,7 @@ const Chat_room = "Public-Chat";
 
 const io = new Server(httpServer, {
     cors: {
-        origin: `http://localhost:3000`,
+        origin: `https://a-public-chat.web.app/`,
         methods: ["GET", "POST"],
         allowedHeaders: ["App-Name"],
         credentials: true
