@@ -6,7 +6,6 @@ const httpServer = require("http").createServer(app);
 
 let users = [];
 const Chat_room = "Public-Chat";
-const port = process.env.PORT || 3000;
 
 const io = new Server(httpServer, {
     cors: {
@@ -52,8 +51,9 @@ io.on("connection", (socket) => {
     });
 });
 
+
 app.get('/', (req, res) => {
     res.send("hey there!");
 });
 
-httpServer.listen(process.env.PORT || 3000, () => console.log(`Server is running on port ${port}`));
+httpServer.listen(process.env.PORT || 3000, () => console.log(`Server is running on port ${process.env.PORT || 3000}`));
