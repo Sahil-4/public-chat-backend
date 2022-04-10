@@ -9,7 +9,7 @@ const Chat_room = "Public-Chat";
 
 const io = new Server(httpServer, {
     cors: {
-        origin: "http://localhost:3000/",
+        origin: "https://a-public-chat.web.app",
         methods: ["GET", "POST"],
         allowedHeaders: ["my-custom-header"],
         credentials: true
@@ -55,4 +55,4 @@ app.get('/', (req, res) => {
     res.send("hey there!");
 });
 
-httpServer.listen(process.env.PORT || 3000, () => console.log(`Server is running on port ${process.env.PORT || 3000}`));
+httpServer.listen(process.env.PORT || 5500, () => console.log(`Server is running on port ${process.env.PORT || 5500}`));
