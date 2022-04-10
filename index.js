@@ -6,7 +6,7 @@ const httpServer = require("http").createServer(app);
 
 let users = [];
 const Chat_room = "Public-Chat";
-const port = process.env.PORT;
+const port = process.env.PORT || 3000;
 
 const io = new Server(httpServer, {
     cors: {
